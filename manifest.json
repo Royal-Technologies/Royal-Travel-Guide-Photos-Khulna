@@ -6672,7 +6672,7 @@
   "slug": "khulna-divisional-stadium-khulna",
   "district": "Khulna",
   "division": "Khulna",
-  "image_no": 1,
+  "image_no": "1",
   "repo": "Royal-Travel-Guide-Photos-Khulna",
   "path_large": "places/khulna/khulna-divisional-stadium-khulna/01-1200.webp",
   "path_thumb": "places/khulna/khulna-divisional-stadium-khulna/01-600.webp",
@@ -6684,8 +6684,8 @@
   "credit": "Bir Mujahid",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Abu_Naser_Stadium_2.jpg",
   "alt_bn": "খুলনা বিভাগীয় স্টেডিয়াম, খুলনা",
-  "width": 1040,
-  "height": 488
+  "width": "1040",
+  "height": "488"
  },
  {
   "entry_id": "p002303",
@@ -6694,7 +6694,7 @@
   "slug": "khulna-divisional-stadium-khulna",
   "district": "Khulna",
   "division": "Khulna",
-  "image_no": 2,
+  "image_no": "2",
   "repo": "Royal-Travel-Guide-Photos-Khulna",
   "path_large": "places/khulna/khulna-divisional-stadium-khulna/02-1200.webp",
   "path_thumb": "places/khulna/khulna-divisional-stadium-khulna/02-600.webp",
@@ -6706,8 +6706,8 @@
   "credit": "Bir Mujahid",
   "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%86%E0%A6%AC%E0%A7%81_%E0%A6%A8%E0%A6%BE%E0%A6%B8%E0%A7%87%E0%A6%B0_%E0%A6%B8%E0%A7%8D%E0%A6%9F%E0%A7%87%E0%A6%A1%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%AE_%E0%A6%AB%E0%A6%9F%E0%A6%95.jpg",
   "alt_bn": "খুলনা বিভাগীয় স্টেডিয়াম, খুলনা",
-  "width": 488,
-  "height": 1040
+  "width": "488",
+  "height": "1040"
  },
  {
   "entry_id": "p002303",
@@ -6716,7 +6716,7 @@
   "slug": "khulna-divisional-stadium-khulna",
   "district": "Khulna",
   "division": "Khulna",
-  "image_no": 3,
+  "image_no": "3",
   "repo": "Royal-Travel-Guide-Photos-Khulna",
   "path_large": "places/khulna/khulna-divisional-stadium-khulna/03-1200.webp",
   "path_thumb": "places/khulna/khulna-divisional-stadium-khulna/03-600.webp",
@@ -6728,8 +6728,8 @@
   "credit": "Bir Mujahid",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Abu_Naser_stadium.jpg",
   "alt_bn": "খুলনা বিভাগীয় স্টেডিয়াম, খুলনা",
-  "width": 1040,
-  "height": 488
+  "width": "1040",
+  "height": "488"
  },
  {
   "entry_id": "p002303",
@@ -6738,7 +6738,7 @@
   "slug": "khulna-divisional-stadium-khulna",
   "district": "Khulna",
   "division": "Khulna",
-  "image_no": 4,
+  "image_no": "4",
   "repo": "Royal-Travel-Guide-Photos-Khulna",
   "path_large": "places/khulna/khulna-divisional-stadium-khulna/04-1200.webp",
   "path_thumb": "places/khulna/khulna-divisional-stadium-khulna/04-600.webp",
@@ -6750,8 +6750,8 @@
   "credit": "Thekhulnaiya",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Abu_Naser_Stadium_2024_Khulna.jpeg",
   "alt_bn": "খুলনা বিভাগীয় স্টেডিয়াম, খুলনা",
-  "width": 540,
-  "height": 540
+  "width": "540",
+  "height": "540"
  },
  {
   "entry_id": "p001518",
@@ -8828,7 +8828,7 @@
   "slug": "mritunjoyi-mujib-kushtia",
   "district": "Kushtia",
   "division": "Khulna",
-  "image_no": 1,
+  "image_no": "1",
   "repo": "Royal-Travel-Guide-Photos-Khulna",
   "path_large": "places/kushtia/mritunjoyi-mujib-kushtia/01-1200.webp",
   "path_thumb": "places/kushtia/mritunjoyi-mujib-kushtia/01-600.webp",
@@ -8840,8 +8840,30 @@
   "credit": "Prodipto Deloar",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Mritunjoyi_Mujib_Mural%2C_Islamic_University%2C_Bangladesh.jpg",
   "alt_bn": "মৃত্যুঞ্জয়ী মুজিব",
-  "width": 1200,
-  "height": 900
+  "width": "1200",
+  "height": "900"
+ },
+ {
+  "entry_id": "p002120",
+  "wp_id": "",
+  "type": "places",
+  "slug": "mukti-maitre-kushtia",
+  "district": "Kushtia",
+  "division": "Khulna",
+  "image_no": 1,
+  "repo": "Royal-Travel-Guide-Photos-Khulna",
+  "path_large": "places/kushtia/mukti-maitre-kushtia/01-1200.webp",
+  "path_thumb": "places/kushtia/mukti-maitre-kushtia/01-600.webp",
+  "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Khulna@main/places/kushtia/mukti-maitre-kushtia/01-1200.webp",
+  "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Khulna@main/places/kushtia/mukti-maitre-kushtia/01-600.webp",
+  "source_url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Mukti_Maitre_Memorial.jpg",
+  "source_domain": "upload.wikimedia.org",
+  "license": "CC BY 4.0",
+  "credit": "মোঃ সাকিবুল হাসান",
+  "credit_url": "https://commons.wikimedia.org/wiki/File:Mukti_Maitre_Memorial.jpg",
+  "alt_bn": "মুক্তি মৈত্রী",
+  "width": 904,
+  "height": 1200
  },
  {
   "entry_id": "p001905",
